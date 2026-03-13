@@ -1,0 +1,19 @@
+{
+  "name": "queue",
+  "description": "Bun-native, Postgres-first background jobs for Bun apps",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "module": "index.ts",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "bun test",
+    "test:integration": "bun test test/postgres.integration.test.ts",
+    "test:soak": "bun run test/postgres.soak.ts"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.9.3"
+  }
+}
