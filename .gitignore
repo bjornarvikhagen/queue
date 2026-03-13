@@ -29,6 +29,7 @@ report.*.json
 
 # IDEs
 .idea
+.cursor
 
 # macOS
 .DS_Store
